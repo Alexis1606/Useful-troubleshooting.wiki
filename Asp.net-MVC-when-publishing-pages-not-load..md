@@ -1,5 +1,5 @@
 Symptoms:
--When deploying to IIS, only the file list is shown and not the application
+- When deploying to IIS, only the file list is shown and not the application
 
 Solution:
 - Configure pool with asp.net 4.0
